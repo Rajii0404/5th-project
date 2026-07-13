@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Successful | ShopEase</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+    <section class="success-page">
+
+        <div class="success-box">
+
+            <i class="fa-solid fa-circle-check success-icon"></i>
+
+            <h1>Order Confirmed!</h1>
+
+            <p>
+                Thank you for shopping with ShopEase.
+                <br>
+                Your order has been placed successfully.
+            </p>
+
+            <h3 id="orderId"></h3>
+
+            <a href="index.html">
+                <button>🛍️ Continue Shopping</button>
+            </a>
+
+        </div>
+
+    </section>
+
+<script>
+
+const id = Math.floor(Math.random()*900000)+100000;
+
+document.getElementById("orderId").innerHTML =
+"Order ID : #"+id;
+
+</script>
+
+</body>
+
+</html>

@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEase | E-Commerce</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+
+    <nav>
+
+        <div class="logo">
+            ShopEase
+        </div>
+
+        <ul> 
+
+
+            <li><a href="index.html">Home</a></li>
+
+            <li><a href="about.html">Products</a></li>
+
+            <li><a href="cart.html">Categories</a></li>
+
+            <li><a href="contact.html">Contact</a></li>
+
+        </ul>
+
+        <button class="cart-btn" onclick="window.location.href='cart.html'">
+            <i class="fa-solid fa-cart-shopping"></i>
+            Cart(<span id="cartCount">0</span>)
+        </button>
+
+    </nav>
+
+    <!-- Hero -->
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>
+Discover Your Next Favorite Product
+</h1>
+
+<p>
+Premium quality products at unbeatable prices.
+</p>
+
+<button>
+Shop Now
+</button>
+
+</div>
+
+</section>
+<section class="search-section">
+
+    <input
+        type="text"
+        id="searchInput"
+        placeholder="🔍 Search products...">
+
+</section>
+<div class="filter-section">
+
+    <button class="filter-btn" onclick="filterProducts('All')">All</button>
+
+    <button class="filter-btn" onclick="filterProducts('Electronics')">Electronics</button>
+
+    <button class="filter-btn" onclick="filterProducts('Fashion')">Fashion</button>
+
+</div>
+
+<!-- Featured Products -->
+
+<section class="products">
+
+<h2>Featured Products</h2>
+
+<div class="productContainer" id="productContainer">
+
+</div>
+
+</section>
+
+<footer>
+
+<footer>
+
+<div class="footer-container">
+
+<div>
+
+<h3>🛍️ ShopEase</h3>
+
+<p>Your trusted online shopping destination.</p>
+
+</div>
+
+<div>
+
+<h3>Quick Links</h3>
+
+<a href="index.html">Home</a><br>
+<a href="about.html">About</a><br>
+<a href="contact.html">Contact</a><br>
+<a href="cart.html">Cart</a>
+
+</div>
+
+<div>
+
+<h3>Contact</h3>
+
+<p>📧 support@shopease.com</p>
+
+<p>📞 +91 98765 43210</p>
+
+</div>
+
+</div>
+
+<hr>
+
+<p class="copyright">
+© 2026 ShopEase | Designed by Rajii 🤍
+</p>
+
+</footer>
+
+</footer>
+<script src="products.js"></script>
+<script src="script.js"></script>
+<div id="popup" class="popup">
+
+    <div class="popup-content">
+
+        <span class="close" onclick="closePopup()">&times;</span>
+
+        <img id="popupImage">
+
+        <h2 id="popupName"></h2>
+
+        <p id="popupPrice"></p>
+
+        <button id="popupBtn">Add to Cart</button>
+
+    </div>
+
+</div>
+
+</body>
+</html>
